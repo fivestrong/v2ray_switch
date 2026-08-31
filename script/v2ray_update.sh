@@ -8,4 +8,5 @@ if [ -d "/jffs/v2ray" ];then
     echo_date 复制文件 >> /tmp/v2ray_log.log
     cp -rf /jffs/v2ray/* /koolshare/bin/
     echo_date 复制文件完成 >> /tmp/v2ray_log.log
+    rm -rf /jffs/v2ray >/dev/null 2>&1
 fi
